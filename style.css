@@ -1,0 +1,85 @@
+/* ====== GLOBAL ====== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* ====== JUDUL ====== */
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+hr {
+    width: 180px;
+    border: 1px solid #2c3e50;
+    margin: 0 auto 15px auto;
+}
+
+/* ====== PARAGRAF ====== */
+p {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* ====== MAP IFARME ====== */
+iframe {
+    border-radius: 6px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ====== TABEL CUACA ====== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+    font-size: 15px;
+}
+
+/* Header tabel */
+table tr:first-child {
+    background: #2c3e50;
+    color: white;
+    font-weight: bold;
+}
+
+/* Warna selang-seling agar rapi */
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+/* Hover effect */
+tr:hover {
+    background: #dce6f7;
+}
+
+/* ====== RESPONSIVE MODE ====== */
+@media(max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    th, td {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    iframe {
+        height: 300px;
+    }
+}
